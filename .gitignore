@@ -1,0 +1,13 @@
+# Go
+/backend/bin/
+/backend/vendor/
+
+# Frontend
+/frontend/node_modules/
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
